@@ -26,7 +26,7 @@ competition.
 | [`tools/edge-analytics`](tools/edge-analytics) | An **analysis tool** (not a bot): measures whether a maker actually has an edge — captured spread vs adverse selection vs transactions-per-fill — from your own fills. Methodology in [docs/measuring-edge.md](docs/measuring-edge.md). |
 | [`skills/`](skills) | [Agent Skills](skills) so an AI coding agent can build SomniaX bots with the right context: a general [`somnia`](skills/somnia) skill and a [`somnibot`](skills/somnibot) skill (the core API, gotchas, and session keys). |
 
-The legacy competition-bot examples were removed because they used the retired dreamDEX API; build on [`strategies/`](strategies) and the [Markets SDK](https://www.npmjs.com/package/@somnia-chain/markets-sdk) instead.
+The old competition-bot examples were removed because they used the legacy dreamDEX API, which is being switched off; build on [`strategies/`](strategies) and the [Markets SDK](https://www.npmjs.com/package/@somnia-chain/markets-sdk) instead.
 
 ## The one thing to know before you start
 

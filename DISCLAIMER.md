@@ -22,7 +22,7 @@ THE MATERIALS ARE PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY K
 
 ## 5. Example Bots, Code and Demonstrations
 
-The `examples/` folder contains code derived from bots submitted by third-party participants in DreamDEX trading competitions. This code has been sanitised and anonymised, and is published with the consent of the relevant participants. It is provided strictly for reference. DreamDEX has not audited, verified, or validated this code and makes no representation that it is correct, safe, complete, or runnable. Run-status labels are informational only and are not a warranty of any kind. Examples marked as reference-only should not be deployed.
+Earlier versions of this Repository contained an `examples/` folder with code derived from bots submitted by third-party participants in DreamDEX trading competitions. This code was sanitised and anonymised, was published with the consent of the relevant participants, and remains available in the Repository's history. It is provided strictly for reference. DreamDEX has not audited, verified, or validated this code and makes no representation that it is correct, safe, complete, or runnable. Run-status labels are informational only and are not a warranty of any kind. Examples marked as reference-only should not be deployed.
 
 Certain contents of this Repository, including the EIP-7702 example, are technical demonstrations only. They illustrate protocol or network capabilities and are not trading strategies. They must not be treated or deployed as such.
 

@@ -57,10 +57,10 @@ and it's over-requoting 14× per fill on top.
 
 ## Run it on your own bot
 
-The primary input is the kit's **own `csv-logger` output** (the `TradeRow` shape
+The primary input is a **trade CSV** (the `TradeRow` shape
 from the legacy `02-modular-typescript` example — columns
 `ts,network,pool,side,action,orderId,price,qty,notional,txHash,note`). If your
-bot already logs trades with that logger, you're ready:
+bot already logs trades in that shape, you're ready:
 
 ```bash
 # Preferred: your trade log + a mid-price log from polling the book.
@@ -81,7 +81,7 @@ npm run analyze -- --trades data/yo-trades.csv --mid data/yo-mids.csv --yield-lo
 
 | File | Format | Where it comes from |
 | --- | --- | --- |
-| `--trades` | `ts,network,pool,side,action,orderId,price,qty,notional,txHash,note` | the kit `csv-logger` (`action` ∈ `post`/`cancel`/`reduce`/`fill`/…) |
+| `--trades` | `ts,network,pool,side,action,orderId,price,qty,notional,txHash,note` | your bot's trade log (`action` ∈ `post`/`cancel`/`reduce`/`fill`/…) |
 | `--mid` | `ts,mid` | poll `SpotPool.getBookLevels` or the WS book channel; log `(bestBid+bestAsk)/2` |
 | `--mid-from-trades` | `ts,price` | a trade tape (e.g. the public trades API) — used as a mid proxy |
 | `--yield-log` | `ts,scoreRate,scoreAccrued,bidW,askW,estYieldUsdso,gasTxs` | optional; from [`strategies/yield-optimizer`](../../strategies/yield-optimizer) `YO_YIELD_CSV` |

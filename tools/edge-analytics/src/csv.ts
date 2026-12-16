@@ -8,7 +8,7 @@
 
 // Loaders that turn logs into the analytics domain types.
 //
-// The primary input is the kit's own csv-logger output (the `TradeRow` shape
+// The primary input is a trade CSV (the `TradeRow` shape
 // from the legacy 02-modular-typescript example): one row per lifecycle action, columns
 //   ts,network,pool,side,action,orderId,price,qty,notional,txHash,note
 // so this example plugs straight into a bot you're already running.
@@ -74,7 +74,7 @@ const toFillSide = (s: string): Fill["side"] =>
   s === "bid" || s === "buy" ? "buy" : "sell";
 
 /**
- * Load fills + per-pool action counts from a kit csv-logger `TradeRow` file.
+ * Load fills + per-pool action counts from a `TradeRow` CSV.
  * Only `action=fill` rows become fills; `post`/`cancel`/`reduce`/`fill` rows all
  * feed the transactions-per-fill counters.
  */

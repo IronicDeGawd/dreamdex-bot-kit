@@ -6,7 +6,6 @@ dist
 .env.*
 !.env.example
 !.env.railway
-examples
 tools
 skills
 packages/core-py

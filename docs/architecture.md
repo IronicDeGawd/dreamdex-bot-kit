@@ -21,8 +21,8 @@ Market lists, order books and candles come from the SDK in both cases.
 ## The contract entry point (post-June-2026 upgrade)
 
 > **This is the single most important thing to get right.** The June 2026 upgrade removed
-> `placeTakerOrderWithoutVault`. Every V1 bot in [`examples/`](../examples) that calls the
-> contract directly uses that removed function — if you copy one, this is the line to change.
+> `placeTakerOrderWithoutVault`. Older V1 bots that call the contract directly use that removed
+> function — if you copy one, this is the line to change.
 
 There is now one entry point, and it's `payable`:
 

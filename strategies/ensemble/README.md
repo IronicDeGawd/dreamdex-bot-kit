@@ -1,9 +1,9 @@
 # ensemble — modular ensemble + optional LLM
 
 Combines the **modular Strategy / Orchestrator** pattern from
-[`examples/02-modular-typescript`](../../examples/02-modular-typescript) with the
+the legacy `02-modular-typescript` example bot with the
 **classical ensemble → decision** idea from
-[`examples/01-multi-strategy-ai`](../../examples/01-multi-strategy-ai), modernized
+the legacy `01-multi-strategy-ai` bot, modernized
 on [`@somnibot-kit/core`](../../packages/core).
 
 Each cycle:

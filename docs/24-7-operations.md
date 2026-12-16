@@ -25,8 +25,7 @@ repeat — is safe but slow. For throughput you manage the nonce locally and sto
   it (and everything queued behind it) can clear.
 
 Core: [`NonceManager`](../packages/core/src/nonce.ts) does allocation, backpressure, and resync.
-Wire it into a high-frequency loop for fire-and-forget submission (see the examples in
-[`../examples`](../examples), e.g. the ops-hardened bots, for real implementations).
+Wire it into a high-frequency loop for fire-and-forget submission.
 
 ## Fire-and-forget submission
 

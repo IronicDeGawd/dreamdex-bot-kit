@@ -58,7 +58,7 @@ and it's over-requoting 14× per fill on top.
 ## Run it on your own bot
 
 The primary input is the kit's **own `csv-logger` output** (the `TradeRow` shape
-from [`../02-modular-typescript`](../../examples/02-modular-typescript) — columns
+from the legacy `02-modular-typescript` example — columns
 `ts,network,pool,side,action,orderId,price,qty,notional,txHash,note`). If your
 bot already logs trades with that logger, you're ready:
 

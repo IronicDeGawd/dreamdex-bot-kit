@@ -9,7 +9,7 @@
 // Loaders that turn logs into the analytics domain types.
 //
 // The primary input is the kit's own csv-logger output (the `TradeRow` shape
-// from examples/02-modular-typescript): one row per lifecycle action, columns
+// from the legacy 02-modular-typescript example): one row per lifecycle action, columns
 //   ts,network,pool,side,action,orderId,price,qty,notional,txHash,note
 // so this example plugs straight into a bot you're already running.
 //

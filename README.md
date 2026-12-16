@@ -24,13 +24,14 @@ competition.
 | [`docs/`](docs) | The bot-specific knowledge the protocol docs don't cover: [getting started](docs/getting-started.md), [architecture](docs/architecture.md), [gotchas](docs/gotchas.md), [backtesting](docs/backtesting.md), [running 24/7](docs/24-7-operations.md), [session keys](docs/session-keys.md) (run a bot with a hot key that can't withdraw funds), [Railway deploy](docs/railway.md), [event contracts](docs/event-contracts.md), [perps](docs/perps.md). |
 | [`advanced/batch-7702`](advanced/batch-7702) | A **technique demo** (not a trading strategy): how to use EIP-7702 to batch multiple actions into a single transaction. |
 | [`tools/edge-analytics`](tools/edge-analytics) | An **analysis tool** (not a bot): measures whether a maker actually has an edge — captured spread vs adverse selection vs transactions-per-fill — from your own fills. Methodology in [docs/measuring-edge.md](docs/measuring-edge.md). |
-| [`examples/`](examples) | The real competition bots, sanitized to core code. Different architectures, languages, and tricks — read them to see how people actually did it. |
 | [`skills/`](skills) | [Agent Skills](skills) so an AI coding agent can build SomniaX bots with the right context: a general [`somnia`](skills/somnia) skill and a [`somnibot`](skills/somnibot) skill (the core API, gotchas, and session keys). |
+
+The old competition-bot examples were removed because they used the legacy dreamDEX API, which is being switched off; build on [`strategies/`](strategies) and the [Markets SDK](https://www.npmjs.com/package/@somnia-chain/markets-sdk) instead.
 
 ## The one thing to know before you start
 
 SomniaX upgraded its spot contracts (June 2026). If you are reading older bot
-code (including most of `examples/`), it will call **`placeTakerOrderWithoutVault`** — that
+code (including the legacy competition bots), it will call **`placeTakerOrderWithoutVault`** — that
 function is **removed**. There is now a single entry point:
 
 ```solidity

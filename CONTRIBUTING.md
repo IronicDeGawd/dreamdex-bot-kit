@@ -15,9 +15,6 @@ correct bot, and everything must match the live contract.
 | `tools/` | First-party utilities (e.g. `edge-analytics`). |
 | `advanced/` | Advanced patterns (e.g. EIP-7702 batching). |
 | `docs/` | Architecture, gotchas, and operations notes. |
-| `examples/` | **Anonymized** real competition bots, kept as read-only reference. |
-
-`examples/` is special — see "Adding or editing an example bot" below.
 
 ## Dev setup & checks
 
@@ -30,7 +27,7 @@ Before opening a PR:
 
 - **`npm run typecheck` must be clean.**
 - If you touch a package/strategy/tool with tests, run them (e.g. `npm test` inside
-  `tools/edge-analytics` or `examples/08-regime-multistrategy`).
+  `tools/edge-analytics`).
 - For Python changes, keep `packages/core-py` importable and its public API mirrored with the TS core.
 - Match the surrounding code: comment density, naming, and the existing idioms. New user-facing code
   is **English only**.
@@ -44,17 +41,6 @@ Before opening a PR:
 **Not accepted:** pure volume-generation or wash-trade tooling (self-matching, multi-wallet fake
 volume, or anything whose only purpose is to inflate transaction count). Honest strategies that
 happen to produce volume by crossing the real book are fine; tooling to fake it is not.
-
-## Adding or editing an example bot
-
-`examples/` holds real bots that teams ran, kept as reference. If you add or edit one:
-
-- **Remove everything personal**: private keys, `.env` files, wallet/rival addresses, developer
-  handles, deploy scripts, dashboards, and any non-English comments/logs.
-- Keep only the genuine strategy code, plus a `.env.example` / `config.example.json`.
-- Add a short `README.md` with an honest **Status** line (is it runnable on the current surface, or a
-  reference that needs modernizing before mainnet?).
-- Don't claim a feature the code doesn't have (e.g. "ships with a test" ⇒ ship a real, asserting test).
 
 ## Pull requests
 

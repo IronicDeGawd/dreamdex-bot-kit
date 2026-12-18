@@ -10,7 +10,7 @@
     "advanced/*"
   ],
   "engines": {
-    "node": ">=20"
+    "node": ">=24"
   },
   "scripts": {
     "postinstall": "npm run build",

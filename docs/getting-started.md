@@ -7,7 +7,7 @@ Python but know nothing about SomniaX yet. The protocol itself is documented at
 
 ## 1. Prerequisites
 
-- Node 20+ (for the TypeScript strategies) and/or Python 3.11+ (for the Python ones).
+- Node 24+ (for the TypeScript strategies) and/or Python 3.11+ (for the Python ones).
 - A funded EVM wallet. **Start on the Somnia Tokyo testnet** (`NETWORK=testnet`, chain `50383`),
   the network behind the [SomniaX testnet app](https://app.testnet.somniax.io); its gas coin is STT.
 - Your private key. For anything past testnet, use an encrypted keystore — see

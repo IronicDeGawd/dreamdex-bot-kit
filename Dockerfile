@@ -1,5 +1,6 @@
 # SomniaX bot worker — deploy via Railway template (see docs/railway.md).
-FROM node:20-bookworm-slim
+# node:24-bookworm-slim, pinned by digest so a re-pointed tag cannot change what the bot runs on.
+FROM node@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
 
 WORKDIR /app
 

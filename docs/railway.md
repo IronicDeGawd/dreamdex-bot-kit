@@ -26,7 +26,7 @@ You can run any of the six TypeScript builder strategies 24/7 on Railway with sa
 
 One Railway **service** (worker):
 
-- Builds from the repo [`Dockerfile`](../Dockerfile) (Node 20, npm workspaces, `@somnibot-kit/core` + strategies).
+- Builds from the repo [`Dockerfile`](../Dockerfile) (Node 24, npm workspaces, `@somnibot-kit/core` + strategies).
 - Runs [`scripts/railway-start.mjs`](../scripts/railway-start.mjs) → `npm run start -w <STRATEGY>`.
 - **No public HTTP** — the bot is a long-running process, not a web app.
 - Restarts on failure (`ON_FAILURE` in [`railway.toml`](../railway.toml)).
